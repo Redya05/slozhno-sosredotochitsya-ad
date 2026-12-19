@@ -321,8 +321,12 @@
    ════════════════════════════════════════════════════════════════════════ */
 
 @media (width >= 768px) {
-  .header__theme-menu { grid-column: 1 / -1; }
-  .section_advice .section__title { max-inline-size: 32%; }
+  .header__theme-menu {
+    grid-column: 1 / -1;
+  }
+  .section_advice .section__title {
+    max-inline-size: 32%;
+  }
   .header {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -408,5 +412,7 @@
 }
 
 @media (width < 768px) {
-  .gallery { gap: 10px; }
+  .gallery {
+    gap: 10px;
+  }
 }
