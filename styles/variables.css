@@ -28,7 +28,8 @@
   --rec-offset: 10px;
   --menu-top: 73px;
   --block-gap: 20px;
-  --section-gap: 40px;
+  --edge-gap: 40px;
+  --section-gap: 50px;
 }
 
 /* Планшет и десктоп: отступы больше */
@@ -38,6 +39,7 @@
     --frame-offset: 20px;
     --rec-offset: 20px;
     --menu-top: 190px;
+    --edge-gap: 60px;
     --section-gap: 80px;
   }
 }
