@@ -1,0 +1,50 @@
+/*
+  Светлая тема при наличии класса theme-light на <html>.
+  Селектор :root.theme-light имеет больший вес, чем медиазапрос
+  предпочтений пользователя, поэтому принудительное переключение
+  работает даже если в системе тёмная схема.
+*/
+
+:root.theme-light {
+  --background-color: #fff1f7;
+  --main-text-color: #353430;
+  --title-color: #ffc2e6;
+  --title-shadow: #ff8dcb;
+  --decor-background-color: #ff8dcb;
+  --decor-text-color: #353430;
+  --frame-color: #353430;
+  --rec-color: transparent;
+  --button-color: #353430;
+  --button-hover-color: rgb(50 49 45 / 40%);
+  --list-marker-color: #ff8dcb;
+  --link-shadow: #ff8dcb;
+  --background-image: url("../images/cover-image-light.png");
+}
+
+/* Надпись REC в светлой теме не показываем */
+:root.theme-light .header__rec {
+  display: none;
+}
+
+/* Авто-тема: если в системе светлая схема и тема не выбрана принудительно */
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark) {
+    --background-color: #fff1f7;
+    --main-text-color: #353430;
+    --title-color: #ffc2e6;
+    --title-shadow: #ff8dcb;
+    --decor-background-color: #ff8dcb;
+    --decor-text-color: #353430;
+    --frame-color: #353430;
+    --rec-color: transparent;
+    --button-color: #353430;
+    --button-hover-color: rgb(50 49 45 / 40%);
+    --list-marker-color: #ff8dcb;
+    --link-shadow: #ff8dcb;
+    --background-image: url("../images/cover-image-light.png");
+  }
+
+  :root:not(.theme-dark) .header__rec {
+    display: none;
+  }
+}

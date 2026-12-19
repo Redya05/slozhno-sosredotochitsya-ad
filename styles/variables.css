@@ -1,0 +1,49 @@
+/*
+  Переменные проекта и их переопределение под различные устройства.
+  Основная тема — тёмная, поэтому все значения по умолчанию заданы для неё.
+*/
+
+:root {
+  /* Шрифт */
+  --main-font: "IBM Plex Mono", "Courier New", monospace;
+
+  /* Цвета тёмной темы */
+  --background-color: #000028;
+  --main-text-color: #f1b2ce;
+  --title-color: #db00ff;
+  --title-shadow: #ff0070;
+  --decor-background-color: #ff0070;
+  --decor-text-color: #000028;
+  --frame-color: #ff0070;
+  --rec-color: #ff0070;
+  --button-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 40%);
+  --list-marker-color: #ff0070;
+  --link-shadow: #ff0070;
+  --background-image: url("../images/cover-image-dark.png");
+
+  /* Отступы и размеры (mobile-first) */
+  --page-padding: 10px;
+  --frame-offset: 10px;
+  --rec-offset: 10px;
+  --menu-top: 73px;
+  --block-gap: 20px;
+  --section-gap: 40px;
+}
+
+/* Планшет и десктоп: отступы больше */
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --frame-offset: 20px;
+    --rec-offset: 20px;
+    --menu-top: 190px;
+    --section-gap: 80px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --menu-top: 20px;
+  }
+}

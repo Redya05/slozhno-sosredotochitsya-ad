@@ -1,0 +1,25 @@
+/*
+  Тёмная тема при наличии класса theme-dark на <html>.
+  Значения дублируют основную тему из variables.css, чтобы явный
+  выбор кнопки «Неон» работал поверх системной светлой схемы.
+*/
+
+:root.theme-dark {
+  --background-color: #000028;
+  --main-text-color: #f1b2ce;
+  --title-color: #db00ff;
+  --title-shadow: #ff0070;
+  --decor-background-color: #ff0070;
+  --decor-text-color: #000028;
+  --frame-color: #ff0070;
+  --rec-color: #ff0070;
+  --button-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 40%);
+  --list-marker-color: #ff0070;
+  --link-shadow: #ff0070;
+  --background-image: url("../images/cover-image-dark.png");
+}
+
+:root.theme-dark .header__rec {
+  display: flex;
+}
